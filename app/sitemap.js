@@ -39,6 +39,12 @@ export default async function sitemap() {
       priority: 0.6,
     },
     {
+      url: `${BASE_URL}/shop`,
+      lastModified: new Date().toISOString(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
       url: `${BASE_URL}/contact`,
       lastModified: new Date().toISOString(),
       changeFrequency: 'yearly',

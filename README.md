@@ -20,6 +20,29 @@ You can start editing the page by modifying `app/page.js`. The page auto-updates
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Shop downloads
+
+The shop is available at `/shop`. Its free PDF listings are defined in
+`app/shop/products.js`, with the finished files in `public/downloads/`:
+
+- Christmas Party Bites
+- Christmas Sweets and Treats
+
+Both are available as direct downloads. A listing with a null `downloadUrl`
+remains marked "Coming soon" until its PDF is supplied.
+
+To publish a download:
+
+1. Put the finished PDF in `public/downloads/` (create the folder if needed).
+2. Update its title, description and cover label in `app/shop/products.js`.
+3. Set its `downloadUrl` to the public path, such as
+   `/downloads/kitchen-download-01.pdf`.
+
+The listing then shows a free PDF download link using the browser's `download`
+attribute, with no checkout or sign-up. Files in `public/downloads/` are public;
+only add the PDFs intended for visitors. Commit the PDF and listing update
+together so they deploy together.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

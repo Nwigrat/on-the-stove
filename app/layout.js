@@ -183,6 +183,7 @@ export default function RootLayout({ children }) {
                 { label: 'About Adelaide', href: '/about' },
                 { label: 'All Recipes', href: '/recipes' },
                 { label: 'My Collections', href: '/collections' },
+                { label: 'Shop', href: '/shop' },
                 { label: 'Contact', href: '/contact' },
               ].map(link => (
                 <Link key={link.href} href={link.href} style={{

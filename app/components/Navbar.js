@@ -299,6 +299,16 @@ export default function Navbar() {
             My collections
           </Link>
 
+          <Link href="/shop" aria-current={pathname === '/shop' ? 'page' : undefined} style={{
+            color: pathname === '/shop' ? '#F4946A' : 'rgba(253,246,238,0.7)',
+            fontFamily: '"Lato", sans-serif',
+            fontSize: '0.88rem',
+            padding: '0.4rem 0.75rem',
+            borderRadius: '6px',
+          }}>
+            Shop
+          </Link>
+
           <Link href="/about" style={{
             color: 'rgba(253,246,238,0.7)',
             fontFamily: '"Lato", sans-serif',
@@ -579,6 +589,18 @@ export default function Navbar() {
             marginTop: '0.5rem',
           }}>
             My collections
+          </Link>
+
+          <Link href="/shop" onClick={() => setMobileOpen(false)} aria-current={pathname === '/shop' ? 'page' : undefined} style={{
+            display: 'block',
+            color: pathname === '/shop' ? '#F4946A' : 'rgba(253,246,238,0.8)',
+            fontFamily: '"Lato", sans-serif',
+            fontSize: '1rem',
+            padding: '0.75rem 0',
+            borderTop: '1px solid rgba(255,255,255,0.06)',
+            marginTop: '0.5rem',
+          }}>
+            Shop
           </Link>
 
           <Link href="/about" onClick={() => setMobileOpen(false)} style={{
